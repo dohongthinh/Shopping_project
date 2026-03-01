@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Shop (Basic JS)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🛒 Mini Shop (Basic JavaScript)</h1>
+
+  <div class="grid">
+    <!-- PRODUCTS -->
+    <div class="card products">
+      <div class="row">
+        <h2>Sản phẩm</h2>
+        <span class="badge" id="countProducts"></span>
+      </div>
+      <div class="muted">Bấm “Thêm” để đưa vào giỏ.</div>
+      <div id="productList"></div>
+    </div>
+
+    <!-- CART -->
+    <div class="card">
+      <div class="row">
+        <h2>Giỏ hàng</h2>
+        <button id="btnClear">Xoá giỏ</button>
+      </div>
+
+      <div id="cartList" class="muted" style="margin-top:8px;">Chưa có sản phẩm.</div>
+
+      <hr>
+
+      <div class="row">
+        <div class="grow">
+          <div class="muted">Mã giảm giá</div>
+          <input id="coupon" placeholder="VD: SALE10" />
+        </div>
+        <div class="shipBox">
+          <div class="muted">Ship</div>
+          <select id="ship">
+            <option value="0">0₫</option>
+            <option value="15000">15,000₫</option>
+            <option value="30000">30,000₫</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row mt10">
+        <div class="muted">Thuế (VAT 10%)</div>
+        <div class="right" id="vat">0₫</div>
+      </div>
+      <div class="row">
+        <div class="muted">Tạm tính</div>
+        <div class="right" id="subtotal">0₫</div>
+      </div>
+      <div class="row">
+        <div class="muted">Giảm giá</div>
+        <div class="right" id="discount">-0₫</div>
+      </div>
+      <div class="row">
+        <div class="muted">Phí ship</div>
+        <div class="right" id="shipping">0₫</div>
+      </div>
+
+      <div class="row mt10">
+        <div class="total">Tổng cộng</div>
+        <div class="total right" id="grandTotal">0₫</div>
+      </div>
+
+      <button class="btnCheckout" id="btnCheckout">Thanh toán</button>
+
+      <div id="msg" class="muted mt10"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
